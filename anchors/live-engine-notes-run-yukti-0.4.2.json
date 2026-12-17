@@ -1,0 +1,7 @@
+{
+  "anchor_ref": "anchors/live-engine-notes-run-yukti-0.4.2.json",
+  "anchor_repo": "github.com/Jiten76/evidence-anchors",
+  "identity": "34012423+Jiten76@users.noreply.github.com",
+  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgNUF29W2bEnHTsqGih+EeYsGmd2\ndHI6jszZQ8BcJn/cEAAAASeXVrdGktZXZpZGVuY2UtdGlwAAAAAAAAAAZzaGE1MTIAAABT\nAAAAC3NzaC1lZDI1NTE5AAAAQEyryUgc7c5M1w6JRrTc7vQlQsfQRA/oUwanu7ptAKTLTD\nhhT3InDDiPpK3mICW2o2swlzVbIV55Y6jUUqSjTgU=\n-----END SSH SIGNATURE-----\n",
+  "tip": "8f91b6a7d12ec39d1cd44257436d088f5253633192bb48bc55bcc5151eefbe56"
+}
