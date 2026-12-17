@@ -37,11 +37,12 @@ Expected:
 ## 3. Verify every anchor signature
 
 Each `anchors/<name>.sig` is a detached signature over that anchor's tip, in the
-namespace `yukti-evidence-tip`. This loop checks all of them against the trust
-root:
+namespace `yukti-evidence-tip`. This loop checks every anchor in `anchors/`,
+including any added after this file was written, against the trust root:
 
 ```
-for n in live-agent-run-2026-12-02 live-engine-notes-run live-notes-run; do
+for f in anchors/*.json; do
+  n=$(basename "$f" .json)
   tip=$(python3 -c "import json;print(json.load(open('anchors/$n.json'))['tip'],end='')")
   printf '%s' "$tip" | ssh-keygen -Y verify -f allowed_signers \
     -I 34012423+Jiten76@users.noreply.github.com -n yukti-evidence-tip \
@@ -61,7 +62,8 @@ Each anchor commit also carries a signed tag `anchor-<name>`. Verify them agains
 the same trust root:
 
 ```
-for n in live-agent-run-2026-12-02 live-engine-notes-run live-notes-run; do
+for f in anchors/*.json; do
+  n=$(basename "$f" .json)
   git -c gpg.ssh.allowedSignersFile=allowed_signers verify-tag "anchor-$n"
 done
 ```
