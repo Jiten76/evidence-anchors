@@ -11,8 +11,8 @@ and the holder cannot produce a valid signature for it.
 
 Each anchor is two files under `anchors/`:
 
-- `<run-id>.json` — `{tip, identity, signature, anchor_repo, anchor_ref}`
-- `<run-id>.sig`  — the detached SSH signature over the raw tip (same bytes as
+- `<run-id>.json`: `{tip, identity, signature, anchor_repo, anchor_ref}`
+- `<run-id>.sig`: the detached SSH signature over the raw tip (same bytes as
   the `signature` field), for direct `ssh-keygen -Y verify`.
 
 The signed payload is the 64-char lowercase hex tip with **no trailing newline**,
