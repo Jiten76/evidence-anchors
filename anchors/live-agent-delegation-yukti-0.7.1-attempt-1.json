@@ -1,0 +1,7 @@
+{
+  "anchor_ref": "anchors/live-agent-delegation-yukti-0.7.1-attempt-1.json",
+  "anchor_repo": "github.com/Jiten76/evidence-anchors",
+  "identity": "34012423+Jiten76@users.noreply.github.com",
+  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgNUF29W2bEnHTsqGih+EeYsGmd2\ndHI6jszZQ8BcJn/cEAAAASeXVrdGktZXZpZGVuY2UtdGlwAAAAAAAAAAZzaGE1MTIAAABT\nAAAAC3NzaC1lZDI1NTE5AAAAQOeUlU8/WnFY85S0VHz9wiEcAGrcPMHVd9uscgoHMKyNZH\ndM3MUYsr7oFvvIHcAdGitRveXZHcupOC9eGAQYDAE=\n-----END SSH SIGNATURE-----\n",
+  "tip": "53f4518c39f93e13b8f646fbf4826e3c5e7fbd05ab525e7a54a905a8216b2610"
+}
